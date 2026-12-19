@@ -38,7 +38,6 @@ A wafer map is a grid of die results. Defects leave patterns on it (rings, scrat
 
 ## Results
 
-![WM-811K macro-F1](docs/images/wm811k_macro_f1.png)
 
 Test results on the headline view (12,408 wafers from 941 lots). The test set was scored once, after every design choice was frozen.
 
@@ -147,7 +146,6 @@ The signal is real but modest and varies across windows, so we do not rank the t
 
 # System Architecture
 
-![System architecture](docs/images/system_architecture.png)
 
 The two modules run side by side and are **never combined into a joint score**: WM-811K and SECOM come from different fabs and share no wafer IDs.
 
